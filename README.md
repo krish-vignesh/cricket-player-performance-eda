@@ -165,6 +165,3 @@ Possible extensions include:
 **Vignesh Krishna**
 
 MBA Business Analytics | Aspiring AI & Data Engineer
-
-- GitHub: *(Add your GitHub profile)*
-- LinkedIn: *(Add your LinkedIn profile)*
